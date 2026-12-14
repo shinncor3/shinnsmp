@@ -39,12 +39,6 @@ nav a:not(.brand):hover,nav a.on{background:#7a5bb8;box-shadow:inset 2px 2px 0 #
 .splash{position:absolute;left:min(58%,440px);top:-46px;color:var(--gold);font-size:clamp(.8rem,1.8vw,1.05rem);text-shadow:2px 2px 0 #3f3a00;transform:rotate(-14deg);animation:splash .55s ease-in-out infinite alternate;white-space:nowrap;pointer-events:none}
 @keyframes splash{to{transform:rotate(-14deg) scale(1.08)}}
 .lede{color:#d8d0e6;font-size:1.08rem;margin-top:34px;max-width:52ch}
-.hearts{display:flex;gap:4px;margin-top:22px;align-items:center}
-.hearts i{width:27px;height:27px;background:url(img/mc/heart.png) 0 0/100% 100%;image-rendering:pixelated}
-.hearts i.e{background-image:url(img/mc/heart_empty.png)}
-.hearts i.lost{animation:steal 2.4s steps(1) infinite}
-@keyframes steal{0%,49%{background-image:url(img/mc/heart.png)}50%,100%{background-image:url(img/mc/heart_empty.png)}}
-.hearts span{font:1.2rem/1 var(--mono);color:var(--muted);margin-left:10px}
 .row{margin-top:30px;display:flex;flex-wrap:wrap;gap:14px;align-items:stretch}
 .ip{display:flex;align-items:center;gap:14px;padding:10px 12px 10px 16px;background:#000b;border:3px solid #000;box-shadow:inset 0 0 0 2px #ffffff1c}
 .ip b{display:block;font:400 1.6rem/1 var(--mono);color:#fff}.ip b::before{content:"> ";color:var(--violet)}
@@ -93,6 +87,11 @@ button:focus-visible,.btn:focus-visible,nav a:focus-visible{outline:3px solid va
 .doc h3{margin:22px 0 10px;color:var(--lilac);font-size:.95rem}
 .doc p,.doc li{color:#ddd5ea;margin-bottom:10px}.doc ul,.doc ol{padding-left:24px}
 .doc ul li::marker{content:"\25A0  ";color:var(--violet)}
+.doc .gem-list{list-style:none;padding:0;display:grid;gap:12px}
+.doc .gem-list li{display:grid;grid-template-columns:56px minmax(0,1fr);align-items:center;gap:16px;margin:0}
+.gem-list img,.gem-single{width:56px;height:56px;object-fit:contain}
+.gem-single{float:left;margin:0 16px 8px 0}
+.recipe-image{display:block;width:min(100%,504px);height:auto;margin:0 0 12px}
 .craft{display:inline-flex;align-items:center;gap:18px;padding:16px;flex-wrap:wrap}
 .craft .ct{font-family:var(--px);font-size:.75rem;width:100%;color:var(--ink);margin-bottom:-6px}
 .grid3{display:grid;grid-template-columns:repeat(3,76px);gap:3px}

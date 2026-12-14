@@ -1,0 +1,3 @@
+document.querySelectorAll("[data-copy]").forEach(function(b){b.addEventListener("click",function(){var t=b.textContent;navigator.clipboard.writeText(b.dataset.copy).then(function(){b.textContent="Copied";setTimeout(function(){b.textContent=t},1500)}).catch(function(){})})});
+var dot=document.getElementById("dot"),lab=document.getElementById("plabel");
+if(dot&&lab){fetch("https://api.mcstatus.io/v2/status/java/shinnsmp.servegame.com").then(function(r){return r.json()}).then(function(d){if(d.online){dot.classList.add("up");lab.textContent=d.players.online+" / "+d.players.max+" online"}else{lab.textContent="Offline"}}).catch(function(){lab.textContent="Status unavailable"})}

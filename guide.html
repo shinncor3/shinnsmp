@@ -2,7 +2,7 @@
 <html lang="en"><head><meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Guide | Shinn SMP</title>
-<meta name="description" content="Shinn SMP: a Nigerian lifesteal Minecraft server with two Maces. Java and Bedrock, free to play.">
+<meta name="description" content="The Shinn SMP player guide: Java and Bedrock joining, BlissGems, mythics and recipes.">
 <link rel="icon" href="server-icon.png">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400;500;600&family=Silkscreen&family=VT323&display=swap" rel="stylesheet">
@@ -15,19 +15,93 @@
 <p><b>Java:</b> add the server <code>shinnsmp.servegame.com</code> and join.</p>
 <p><b>Bedrock:</b> add a server with address <code>shinnsmp.servegame.com</code> and port <code>19132</code>.</p>
 <p>New here? Register with <code>/register &lt;password&gt; &lt;password&gt;</code>. Next time use <code>/login &lt;password&gt;</code>. You get a guide book on your first join, and <code>/guide</code> gives you a new one.</p>
-<h2>Lifesteal</h2>
-<p>Dying costs a heart. Killing another player gives you one. Run out of hearts and you are eliminated until someone revives you.</p>
-<h2 id="recipes">Recipes</h2>
-<h3>Heart</h3><div class="craft gui"><div class="ct">Crafting</div><div class="grid3"><span class="slot gold"><img src="img/mc/gold_block.png" alt="">Gold Block</span><span class="slot gold"><img src="img/mc/gold_block.png" alt="">Gold Block</span><span class="slot gold"><img src="img/mc/gold_block.png" alt="">Gold Block</span><span class="slot obs"><img src="img/mc/obsidian.png" alt="">Obsidian</span><span class="slot star x"><img src="img/mc/nether_star.png" alt="">Nether Star</span><span class="slot obs"><img src="img/mc/obsidian.png" alt="">Obsidian</span><span class="slot dia"><img src="img/mc/diamond_block.png" alt="">Diamond Block</span><span class="slot dia"><img src="img/mc/diamond_block.png" alt="">Diamond Block</span><span class="slot dia"><img src="img/mc/diamond_block.png" alt="">Diamond Block</span></div><div class="arrow" aria-hidden="true"></div><div class="out slot hrt"><img src="img/mc/heart.png" alt="">Heart</div></div>
-<p class="cap">Use it to regain a lost heart.</p>
-<h3>Revive Beacon</h3><div class="craft gui"><div class="ct">Crafting</div><div class="grid3"><span class="slot dmd"><img src="img/mc/diamond.png" alt="">Diamond</span><span class="slot bea"><img src="img/mc/beacon.png" alt="">Beacon</span><span class="slot dmd"><img src="img/mc/diamond.png" alt="">Diamond</span><span class="slot obs"><img src="img/mc/obsidian.png" alt="">Obsidian</span><span class="slot hrt x"><img src="img/mc/heart.png" alt="">Heart</span><span class="slot obs"><img src="img/mc/obsidian.png" alt="">Obsidian</span><span class="slot dmd"><img src="img/mc/diamond.png" alt="">Diamond</span><span class="slot bea"><img src="img/mc/beacon.png" alt="">Beacon</span><span class="slot dmd"><img src="img/mc/diamond.png" alt="">Diamond</span></div><div class="arrow" aria-hidden="true"></div><div class="out slot bea"><img src="img/mc/beacon.png" alt="">Revive Beacon</div></div>
-<p class="cap">Revives a fully eliminated player.</p>
-<h2>The Maces</h2><p>Only two Maces will ever exist on this server. Whoever crafts one has to defend it.</p>
-<h2>Commands</h2><ul><li><code>/msg &lt;player&gt; &lt;message&gt;</code> private message</li><li><code>/g &lt;message&gt;</code> group chat</li><li><code>/guide</code> get the guide book again</li><li><code>/help</code> every command you can use</li></ul>
-<h2>Voice chat</h2>
+<h2 id="blissgems">BlissGems</h2>
+<p>Discover gem abilities, crafting recipes and the Dragon Egg&rsquo;s powers. This guide covers the standard mechanics; some details may differ in game.</p>
+<p>BlissGems has eight main gem types: Astra, Fire, Flux, Life, Puff, Speed, Strength and Wealth. Hold a gem in your offhand for its passive effects. Abilities have their own controls and cooldowns.</p>
+<h3>Energy and tiers</h3>
+<p>Players start with 10 energy, gain one for a player kill (unless the victim is already broken) and lose one on death. At one energy, abilities stop; at zero, passive effects stop too. A Restoration Book can restore a broken gem.</p>
+<p>Gems start at tier 1. A Gem Upgrader raises a gem to tier 2, opening more abilities; dying returns it to tier 1.</p>
+<h3>Controls</h3>
+<p>Ability 1 uses right-click and ability 2 uses shift + right-click. For abilities 3 and 4, Java uses F and shift + F; Bedrock uses hit and shift + hit. Use <code>/bliss ability</code> to view or change bindings.</p>
+<p>BlissGems has a Java resource pack for custom textures and sounds. Bedrock players can ask the community for help with textures.</p>
+<h2 id="gems">The gems</h2>
+<p>These are the eight main gem types. Their abilities and passives can depend on tier and energy. Players receive a random starter gem; regular gems are not normally crafted.</p>
+<ul class="gem-list">
+<li><img src="https://wiki.fourubka.dev/wiki/gems/astra.png" alt="" width="56" height="56" loading="lazy"><span><b>Astra:</b> evades some hits and gains temporary bonus hearts from kills; its powers include Dimensional Drift and Dimensional Void.</span></li>
+<li><img src="https://wiki.fourubka.dev/wiki/gems/fire.png" alt="" width="56" height="56" loading="lazy"><span><b>Fire:</b> brings fire resistance and ore autosmelting, with abilities including Fireball and Meteor Shower.</span></li>
+<li><img src="https://wiki.fourubka.dev/wiki/gems/flux.png" alt="" width="56" height="56" loading="lazy"><span><b>Flux:</b> combines mobility and stunning arrows with abilities such as Flashbang and Flux Beam.</span></li>
+<li><img src="https://wiki.fourubka.dev/wiki/gems/life.png" alt="" width="56" height="56" loading="lazy"><span><b>Life:</b> focuses on healing and food benefits, with powers including Vitality Vortex and Circle of Life.</span></li>
+<li><img src="https://wiki.fourubka.dev/wiki/gems/puff.png" alt="" width="56" height="56" loading="lazy"><span><b>Puff:</b> specialises in movement, double jumps and fall protection; Dash and Breezy Bash add more mobility.</span></li>
+<li><img src="https://wiki.fourubka.dev/wiki/gems/speed.png" alt="" width="56" height="56" loading="lazy"><span><b>Speed:</b> grants speed and helps with soul sand, with abilities including Blur and Terminal Velocity.</span></li>
+<li><img src="https://wiki.fourubka.dev/wiki/gems/strength.png" alt="" width="56" height="56" loading="lazy"><span><b>Strength:</b> favours close combat and stronger hits at low health, with Shadow Stalker and Chad Strength among its abilities.</span></li>
+<li><img src="https://wiki.fourubka.dev/wiki/gems/wealth.png" alt="" width="56" height="56" loading="lazy"><span><b>Wealth:</b> focuses on luck, equipment and trading benefits, with Pockets and other abilities.</span></li>
+</ul>
+<p>See the <a href="https://wiki.fourubka.dev/blissgems">BlissGems wiki</a> for each gem&rsquo;s full abilities.</p>
+<h3>Auratus and Heretic: mythic gems</h3>
+<p>Auratus and Heretic are tier 2 mythic gems, separate from the eight regular gems. They cannot be crafted or obtained from a Gem Trader. Your regular gem is stored while you hold a mythic and returned when you lose it.</p>
+<ul class="gem-list">
+<li><img src="https://static.wikitide.net/blisssmpwiki/c/cd/Auratus_Gem_Bigger_%282%29.png" alt="" width="56" height="56" loading="lazy"><span><b>Auratus:</b> grappling chains pull enemies or move you to terrain; a ground slam and Echoing Aegis parry round out its kit. <a href="https://wiki.fourubka.dev/blissmythics/auratus">Auratus details</a>.</span></li>
+<li><img src="https://static.wikitide.net/blisssmpwiki/c/ce/Heretic_Gem_Bigger.png" alt="" width="56" height="56" loading="lazy"><span><b>Heretic:</b> Bloodsaws and Bloodstorm apply pressure through bleeding, while Bloodlink connects targets so damage can be shared. <a href="https://wiki.fourubka.dev/blissmythics/heretic">Heretic details</a>.</span></li>
+</ul>
+<p>With a mythic in your main hand, left-click for its first ability and right-click for its second. Mythic abilities require at least two energy, and certain attacks skip trusted players.</p>
+<h3>Gold Gem</h3>
+<img class="gem-single" src="https://static.wikitide.net/blisssmpwiki/f/f5/Gold_Gem_Transparent.png" alt="" width="56" height="56" loading="lazy">
+<p>The Gold Gem is separate from the regular starter pool. It can hold other gems&rsquo; souls and channel their powers. The <a href="https://wiki.fourubka.dev/blissgems/gold-gem">Gold Gem guide</a> explains the Golden Dream ritual and an alternative crafting recipe.</p>
+<p class="cap">Main gem images: <a href="https://wiki.fourubka.dev/blissgems">BlissGems wiki</a>. <a href="https://blisssmp.miraheze.org/wiki/File:Auratus_Gem_Bigger_(2).png">Auratus</a>, <a href="https://blisssmp.miraheze.org/wiki/File:Heretic_Gem_Bigger.png">Heretic</a> and <a href="https://blisssmp.miraheze.org/wiki/File:Gold_Gem_Transparent.png">Gold</a> illustrations uploaded by Heliianth to Bliss SMP Wiki, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Illustrations may differ from the plugin resource pack.</p>
+<h2 id="recipes">BlissGems recipes</h2>
+<p>These are the standard recipes for <em>items</em>, not the eight regular or two mythic gems. Each row runs left to right in a 3&times;3 crafting grid. The Gem Upgrader may require progression before you can craft it.</p>
+<h3>Gem Fragment &times;4</h3>
+<img class="recipe-image" src="https://wiki.fourubka.dev/wiki/recipes/gem_fragment.webp" alt="Gem Fragment crafting grid" width="504" height="204" loading="lazy">
+<p>Diamond, Amethyst Cluster, Diamond<br>Emerald, Iron Block, Emerald<br>Diamond, Amethyst Cluster, Diamond</p>
+<h3>Gem Trader</h3>
+<img class="recipe-image" src="https://wiki.fourubka.dev/wiki/recipes/gem_trader.webp" alt="Gem Trader crafting grid" width="504" height="204" loading="lazy">
+<p>Diamond Block, Dragon&rsquo;s Breath, Diamond Block<br>Dragon&rsquo;s Breath, Sculk Catalyst, Dragon&rsquo;s Breath<br>Diamond Block, Dragon&rsquo;s Breath, Diamond Block</p>
+<h3>Gem Upgrader</h3>
+<img class="recipe-image" src="https://wiki.fourubka.dev/wiki/recipes/gem_upgrader.webp" alt="Gem Upgrader crafting grid" width="504" height="204" loading="lazy">
+<p>Diamond Block, Diamond Block, Diamond Block<br>Diamond Block, Nether Star, Diamond Block<br>Diamond Block, Diamond Block, Diamond Block</p>
+<h3>Repair Kit</h3>
+<img class="recipe-image" src="https://wiki.fourubka.dev/wiki/recipes/repair_kit.webp" alt="Repair Kit crafting grid" width="504" height="204" loading="lazy">
+<p>Prismarine Shard, Anvil, Prismarine Shard<br>Netherite Ingot, Netherite Upgrade Smithing Template, Netherite Ingot<br>Prismarine Shard, Anvil, Prismarine Shard</p>
+<h3>Revive Beacon</h3>
+<img class="recipe-image" src="https://wiki.fourubka.dev/wiki/recipes/revive_beacon.webp" alt="Revive Beacon crafting grid" width="504" height="204" loading="lazy">
+<p>Echo Shard, Totem of Undying, Echo Shard<br>Totem of Undying, Beacon, Totem of Undying<br>Echo Shard, Totem of Undying, Echo Shard</p>
+<h3>Restoration Book</h3>
+<img class="recipe-image" src="https://wiki.fourubka.dev/wiki/recipes/restoration_book.webp" alt="Restoration Book crafting grid" width="504" height="204" loading="lazy">
+<p>Prismarine Shard, Totem of Undying, Prismarine Shard<br>Echo Shard, Nether Star, Echo Shard<br>Prismarine Shard, Book, Prismarine Shard</p>
+<h3>Prismatic Edge</h3>
+<img class="recipe-image" src="https://wiki.fourubka.dev/wiki/recipes/prismatic_edge.webp" alt="Prismatic Edge crafting grid" width="504" height="204" loading="lazy">
+<p>Empty, Prismarine Shard, empty<br>Empty, Netherite Sword, empty<br>Echo Shard, Nether Star, Echo Shard</p>
+<h3>Gold Gem (optional recipe)</h3>
+<img class="recipe-image" src="https://wiki.fourubka.dev/wiki/recipes/gold_gem.webp" alt="Optional Gold Gem crafting grid" width="504" height="204" loading="lazy">
+<p>Wire Fragment, Wire Fragment, Wire Fragment<br>Wire Fragment, Fragment Core, Wire Fragment<br>Wire Fragment, empty, Wire Fragment</p>
+<p>The Gold Gem can also be summoned through the Golden Dream ritual. Recipe images are from the <a href="https://wiki.fourubka.dev/blissgems">BlissGems wiki</a>; its <a href="https://wiki.fourubka.dev/blissgems/crafting">crafting guide</a> has more details.</p>
+<h2 id="dragon-egg">Bliss Dragon Egg</h2>
+<p>Carrying the Dragon Egg can give you 10 extra hearts and halve the cooldowns of supported gem abilities used while carrying it. Existing cooldowns are not reset. Learn more about <a href="https://modrinth.com/plugin/blissdragonegg">BlissDragonEgg</a>.</p>
+<h2 id="commands">Player commands</h2>
+<h3>Account</h3>
+<ul>
+<li><code>/register &lt;password&gt; &lt;password&gt;</code> &mdash; register your account</li>
+<li><code>/login &lt;password&gt;</code> &mdash; log in</li>
+<li><code>/changepassword &lt;old&gt; &lt;new&gt;</code> &mdash; change your password</li>
+</ul>
+<h3>Chat</h3>
+<ul>
+<li><code>/msg &lt;player&gt; &lt;message&gt;</code> &mdash; send a private message</li>
+<li><code>/g</code> &mdash; group chat</li>
+<li><code>/guide</code> &mdash; reprint the server guide book</li>
+<li><code>/commands</code> or <code>/cmds</code> &mdash; open the commands book</li>
+</ul>
+<h3>Bliss Gems</h3>
+<ul>
+<li><code>/bliss</code> &mdash; open the gems menu</li>
+<li><code>/bliss info</code> &mdash; see your own gem</li>
+</ul>
+<h3>Voice chat</h3>
 <p><b>Java:</b> install the Simple Voice Chat mod (Modrinth). Press V in game for its settings.</p>
-<p><b>Bedrock:</b> get the free VCMC app at <a href="https://antoic.com/app">antoic.com/app</a>. In its settings enter your name <b>with a dot at the start</b> (Steve becomes <code>.Steve</code>). Tap Join a server, then join the game. If the app shows a <code>/vcmc:verify</code> code, paste it into chat.</p>
-<p>You hear players near you, and Java and Bedrock players can hear each other.</p></main>
+<p><b>Bedrock:</b> get the free VCMC app at <a href="https://antoic.com/app">antoic.com/app</a>. In its settings enter your name <b>with a dot at the start</b> (Steve becomes <code>.Steve</code>). Tap Join a server, then join the game.</p>
+<p>You hear players near you, and Java and Bedrock players can hear each other.</p>
+<h3>Help</h3>
+<p>Need help? Join the <a href="https://chat.whatsapp.com/K5ZbljcVVDeKWfmVWVsNQM">WhatsApp community</a> or <a href="https://discord.gg/WnbCz7F5Ht">Discord</a>.</p></main>
 <footer><div class="wrap"><div class="frow"><span>shinnsmp.servegame.com &middot; Bedrock port 19132</span>
 <span><a href="https://chat.whatsapp.com/K5ZbljcVVDeKWfmVWVsNQM">WhatsApp</a> &middot; <a href="https://discord.gg/WnbCz7F5Ht">Discord</a></span></div>
 <p class="dis">Shinn SMP is a community server. Not an official Minecraft product, not approved by or associated with Mojang or Microsoft.</p></div></footer>

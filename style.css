@@ -116,3 +116,27 @@ footer a{color:#b6f08a}
 @media(max-width:760px){.hero{grid-template-columns:1fr;padding-top:48px}.drop{width:130px;order:-1;justify-self:start}.ledger{grid-template-columns:1fr}.relic{grid-template-columns:1fr;gap:16px;padding:20px}.relic .slot{width:72px;height:72px}.relic .slot img{width:50px;height:50px}.relic .tag{grid-column:1/-1;justify-self:start}.status{margin-left:0}.splash{left:auto;right:0;top:-22px}}
 @media(max-width:520px){.grid3{grid-template-columns:repeat(3,64px)}.grid3 span{width:64px;height:64px;font-size:.9rem}.grid3 img{width:26px;height:26px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important}}
+
+
+/* legibility + Discord (Dec 2026) */
+:root{--body:'Atkinson Hyperlegible',system-ui,sans-serif;--muted:#bdb5cc;--discord:#6d3fd6;--discord-hi:#9a74f0;--discord-lo:#40208f}
+body{font-size:19px;line-height:1.65;image-rendering:auto}
+img{image-rendering:pixelated}
+p,li{max-width:68ch}
+.lede{font-size:1.2rem;color:#e6e0f0}
+.lr p,.rules li,.doc p,.doc li{font-size:1.1rem;color:#ece7f5}
+.doc li{line-height:1.6}
+.also{font:1.1rem/1.5 var(--body);color:var(--muted)}
+.ip small{font:1rem/1.2 var(--body);color:var(--muted)}
+.ip b{font-size:1.7rem}
+nav a:not(.brand){font-size:.95rem;padding:9px 14px;text-shadow:none}
+.label{font-size:1rem}
+.tag{font-size:.85rem}
+.lr h3{font-size:1.1rem}
+.doc h3{font-size:1.05rem}
+button,.btn{font-size:1rem;text-shadow:none;min-height:44px}
+.btn.go{font-size:1.05rem;text-shadow:none}
+.btn.discord{background:var(--discord);box-shadow:inset 3px 3px 0 var(--discord-hi),inset -3px -3px 0 var(--discord-lo);padding:14px 24px;font-size:1.15rem;font-weight:700}
+.btn.discord:hover{background:#7d52e6}
+nav a.navdc{background:var(--discord);box-shadow:inset 2px 2px 0 var(--discord-hi),inset -2px -2px 0 var(--discord-lo);font-weight:700}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}

@@ -140,3 +140,13 @@ button,.btn{font-size:1rem;text-shadow:none;min-height:44px}
 .btn.discord:hover{background:#7d52e6}
 nav a.navdc{background:var(--discord);box-shadow:inset 2px 2px 0 var(--discord-hi),inset -2px -2px 0 var(--discord-lo);font-weight:700}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+/* nav copy-IP + join steps */
+.navip{font-size:.9rem;min-height:40px;padding:7px 14px;margin-left:6px}
+.steps{padding:28px 32px}
+.steps h2{font-size:1.5rem;margin-bottom:16px;color:var(--gold);text-shadow:2px 2px 0 #3f3a00}
+.steps ol{list-style:decimal;padding-left:1.4em;display:grid;gap:14px}
+.steps li{font-size:1.1rem;max-width:70ch;padding-left:6px}
+.steps li::marker{font-family:var(--px);color:var(--gold)}
+.steps a{color:var(--lilac)}
+@media(max-width:520px){.steps{padding:20px 18px}.navip{margin-left:0}}
